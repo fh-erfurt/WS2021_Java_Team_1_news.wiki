@@ -7,3 +7,4 @@ This project uses
 - Java 17 (LL8 in Java 1)
 - Junit 5
 - AssertJ
+- Lombok
