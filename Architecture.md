@@ -2,3 +2,10 @@ The news service manages articles. Articles can be saved, deleted and also be ed
 described in this section 
 - general & detailed data structure
 - general & detailed architecture
+# Data structure
+## Overview
+## Detailed view
+
+# Service Architecture
+## Overview
+## Detailed view
