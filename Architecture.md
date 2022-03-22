@@ -6,8 +6,12 @@ described in this section:
 ## Overview
 This diagram doesn't include the data provided by the services appointments, faculties, and persons. The _Article_ is the main Component of this service and holds the entire information relevant for reading an article. An _ArticlePreview_ on the other hand only holds the information relevant for a preview of an _Article_ which can be shown when scrolling through a listing of articles, for example. Each _Article_ is also an _Entry_ which gives them an ID to work with.
 Both _PreviewRequest_ and _RequestType_ are relevant for filtering and sorting _Articles_.
-## Detailed view
 
+![data-structure(1)](https://user-images.githubusercontent.com/92719710/159478325-c927de0e-12a6-455c-9a81-737c8d98b66a.jpg)
+## Detailed view
+This is a more detailed view of the data structure with all the attributes.
+
+![data-structure](https://user-images.githubusercontent.com/92719710/159477348-2471f0ab-11d3-4edb-9824-e47cbd8846e0.jpg)
 # Service Architecture
 ## Overview
 ## Detailed view
