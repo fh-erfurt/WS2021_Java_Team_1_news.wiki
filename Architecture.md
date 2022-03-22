@@ -1,11 +1,10 @@
 The news service manages articles. Articles can be saved, deleted, and also be edited. The Service also provides the functionality to filter, search and sort articles.
 described in this section:
-- general & detailed data structure
-- general & detailed architecture
+- general & detailed view of the data structure
+- overview of the architecture
 # Data structure
 ## Overview
-This diagram doesn't include the data provided by the services appointments, faculties, and persons. The _Article_ is the main Component of this service and holds the entire information relevant for reading an article. An _ArticlePreview_ on the other hand only holds the information relevant for a preview of an _Article_ which can be shown when scrolling through a listing of articles, for example. Each _Article_ is also an _Entry_ which gives them an ID to work with.
-Both _PreviewRequest_ and _RequestType_ are relevant for filtering and sorting _Articles_.
+This diagram doesn't include the data provided by the services appointments, faculties, and persons. The _Article_ is the main Component of this service and holds the entire information relevant for reading an article. An _ArticlePreview_ on the other hand only holds the information relevant for a preview of an _Article_ when scrolling through a listing of articles, for example. Each _Article_ is also an _Entry_ which gives them an ID to work with. Both _PreviewRequest_ and _RequestType_ are relevant for filtering and sorting _Articles_.
 
 ![data-structure(1)](https://user-images.githubusercontent.com/92719710/159478325-c927de0e-12a6-455c-9a81-737c8d98b66a.jpg)
 ## Detailed view
@@ -13,5 +12,7 @@ This is a more detailed view of the data structure with all the attributes.
 
 ![data-structure](https://user-images.githubusercontent.com/92719710/159477348-2471f0ab-11d3-4edb-9824-e47cbd8846e0.jpg)
 # Service Architecture
-## Overview
-## Detailed view
+The service news has a 3 layered architecture. These layers are
+* Presentation layer - The interface for using clients and expose the data and functionality.
+* Business layer - Contains the logic of the application for data manipulation and data preparation/mapping
+* Persistence - Represents the access layer to the stored data.
