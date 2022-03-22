@@ -1,5 +1,5 @@
-The news service manages articles. Articles can be saved, deleted, and also be edited. The Service also provides the functionality to filter, search and sort articles.
-described in this section:
+The news service manages news articles. Articles can be saved, deleted, and also be edited. The Service also provides the functionality to filter, search and sort articles.
+This section describes:
 - general & detailed view of the data structure
 - overview of the architecture
 # Data structure
