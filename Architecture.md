@@ -14,15 +14,15 @@ This is a more detailed view of the data structure with all the attributes.
 # Service Architecture
 ## Overview
 The service news has a 3 layered architecture. These layers are
-* Presentation layer - The interface for using clients and expose the data and functionality.
+* Presentation layer - The interface for using clients and exposing the data and functionality.
 * Business layer - Contains the logic of the application for data manipulation and data preparation/mapping
 * Repository - Represents the access layer to the stored data
 
 The _yellow_ marked classes represent dev implementations
 
-The most important class is the __NewsController__. It manages all the logic of the other classes. It contains information about the current __Repository__ and also uses the __ArticleValidator__ class to validate articles whenever they should be stored. The __ArticleRequestHandler__ manages incoming requests which are passed through the __NewsController__. Requests have specifc structure (see detailed Data Structure). 
+The most important class is the __NewsController__. It manages all the logic of the other classes. It contains information about the current __Repository__ and also uses the __ArticleValidator__ class to validate articles whenever they should be stored. The __ArticleRequestHandler__ manages incoming requests which are passed through the __NewsController__. Requests have a specific structure (see detailed Data Structure). 
 
-The __NewsResourceClient__ is used commmunicate with our Service. On our service side we implement this interface with the __NewsResource__ class. The main reason for this class is used to map between the different article data objects, it also uses the __NewsController__ to get access to the articles
+The __NewsResourceClient__ is used to commmunicate with our Service. On our service side we implement this interface with the __NewsResource__ class. The main use for this class is to map between the different article data objects. It also uses the __NewsController__ to get access to the articles
 
 ![classDiagram-Page-2](https://user-images.githubusercontent.com/92718953/159918928-721b59b4-3fcc-464a-8121-b59ad5311b46.svg)
 
