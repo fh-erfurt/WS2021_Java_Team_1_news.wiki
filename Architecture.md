@@ -1,7 +1,7 @@
 The news service manages news articles. Articles can be saved, deleted, and also be edited. The Service also provides the functionality to filter, search and sort articles.
 This section describes:
 - general & detailed view of the data structure
-- overview of the architecture
+- general & detailed view of the architecture
 # Data structure
 ## Overview
 This diagram doesn't include the data provided by the services appointments, faculties, and persons. The _Article_ is the main Component of this service and holds the entire information relevant for reading an article. An _ArticlePreview_ on the other hand only holds the information relevant for a preview of an _Article_ when scrolling through a listing of articles, for example. Each _Article_ is also an _Entry_ which gives them an ID to work with. Both _PreviewRequest_ and _RequestType_ are relevant for filtering and sorting _Articles_.
@@ -12,12 +12,16 @@ This is a more detailed view of the data structure with all the attributes.
 
 ![data-structure](https://user-images.githubusercontent.com/92719710/159477348-2471f0ab-11d3-4edb-9824-e47cbd8846e0.jpg)
 # Service Architecture
+## Overview
 The service news has a 3 layered architecture. These layers are
 * Presentation layer - The interface for using clients and expose the data and functionality.
 * Business layer - Contains the logic of the application for data manipulation and data preparation/mapping
 * Persistence - Represents the access layer to the stored data
 
-![classDiagram drawio](https://user-images.githubusercontent.com/92718953/159915581-5e47b0fa-aed6-4e72-a88a-b96db5109d2a.png)
----
 ![classDiagram-Page-2](https://user-images.githubusercontent.com/92718953/159918928-721b59b4-3fcc-464a-8121-b59ad5311b46.svg)
+
+## Detailed view
+This is a more detailed view of the service architecture with all the attributes and functions.
+
+![classDiagram drawio](https://user-images.githubusercontent.com/92718953/159915581-5e47b0fa-aed6-4e72-a88a-b96db5109d2a.png)
 .
