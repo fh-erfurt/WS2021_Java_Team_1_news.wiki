@@ -8,3 +8,4 @@ This project uses
 - Junit 5
 - AssertJ
 - Lombok
+- ModuleMapper
