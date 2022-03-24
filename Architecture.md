@@ -18,7 +18,9 @@ The service news has a 3 layered architecture. These layers are
 * Business layer - Contains the logic of the application for data manipulation and data preparation/mapping
 * Repository - Represents the access layer to the stored data
 
-the yellow marked classes represent dev implementations
+The yellow marked classes represent dev implementations
+
+The most important class is the __NewsController__. It manages all the logic of the other classes. It contains information about the current __Repository__ and also uses the __ArticleValidator__ class to validate articles whenever they should be stored. The __ArticleRequestHandler__ manages incoming requests which are passed through the __NewsController__. Requests have specifc structure (see detailed Data Structure).
 
 ![classDiagram-Page-2](https://user-images.githubusercontent.com/92718953/159918928-721b59b4-3fcc-464a-8121-b59ad5311b46.svg)
 
