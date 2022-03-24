@@ -17,6 +17,7 @@ The service news has a 3 layered architecture. These layers are
 * Presentation layer - The interface for using clients and expose the data and functionality.
 * Business layer - Contains the logic of the application for data manipulation and data preparation/mapping
 * Repository - Represents the access layer to the stored data
+
 the yellow marked classes represent dev implementations
 
 ![classDiagram-Page-2](https://user-images.githubusercontent.com/92718953/159918928-721b59b4-3fcc-464a-8121-b59ad5311b46.svg)
