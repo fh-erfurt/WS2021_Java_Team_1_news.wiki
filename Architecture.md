@@ -16,6 +16,6 @@ The service news has a 3 layered architecture. These layers are
 * Presentation layer - The interface for using clients and expose the data and functionality.
 * Business layer - Contains the logic of the application for data manipulation and data preparation/mapping
 * Persistence - Represents the access layer to the stored data
-![classDiagram](https://user-images.githubusercontent.com/92718953/159915446-204ab0c2-cab3-4363-a037-4e7812ac3d81.jpg)
+
 ![classDiagram drawio](https://user-images.githubusercontent.com/92718953/159915581-5e47b0fa-aed6-4e72-a88a-b96db5109d2a.png)
 .
