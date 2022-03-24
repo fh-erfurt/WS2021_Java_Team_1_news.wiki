@@ -18,4 +18,6 @@ The service news has a 3 layered architecture. These layers are
 * Persistence - Represents the access layer to the stored data
 
 ![classDiagram drawio](https://user-images.githubusercontent.com/92718953/159915581-5e47b0fa-aed6-4e72-a88a-b96db5109d2a.png)
+---
+![classDiagram-Page-2](https://user-images.githubusercontent.com/92718953/159918928-721b59b4-3fcc-464a-8121-b59ad5311b46.svg)
 .
